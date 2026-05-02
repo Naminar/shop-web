@@ -10,7 +10,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>${empty pageTitle ? 'TechShop' : pageTitle.concat(' – TechShop')}</title>
+    <title>${empty pageTitle ? 'MiptShop' : pageTitle.concat(' – MiptShop')}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
@@ -18,7 +18,7 @@
 <body>
 <nav class="nav">
     <div class="nav-inner">
-        <a class="nav-brand" href="${pageContext.request.contextPath}/products">🛒 TechShop</a>
+        <a class="nav-brand" href="${pageContext.request.contextPath}/products">🛒 MiptShop</a>
 
         <% if (currentUser != null) { %>
             <!-- Search -->

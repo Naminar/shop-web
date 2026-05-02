@@ -5,7 +5,7 @@
          http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
          version="4.0">
 
-    <display-name>TechShop</display-name>
+    <display-name>MiptShop</display-name>
 
     <welcome-file-list>
         <welcome-file>login.jsp</welcome-file>

@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 public class DBConnection {
 
-    private static final String URL      = "jdbc:mysql://localhost:3306/techshop?useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8";
+    private static final String URL      = "jdbc:mysql://localhost:3306/miptshop?useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8";
     private static final String USER     = "root";
     private static final String PASSWORD = "1111";
 

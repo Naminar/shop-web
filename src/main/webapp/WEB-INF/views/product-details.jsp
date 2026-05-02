@@ -20,7 +20,7 @@
         </c:when>
         <c:otherwise>
             <div class="detail-layout">
-                <!-- Placeholder изображения -->
+                <!-- Placeholder -->
                 <div class="detail-placeholder">📦</div>
 
                 <!-- Info -->

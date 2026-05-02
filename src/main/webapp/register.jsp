@@ -10,7 +10,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Регистрация – TechShop</title>
+    <title>Регистрация – MiptShop</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
@@ -18,7 +18,7 @@
 <body>
 <div class="form-card">
     <div style="text-align:center;margin-bottom:1.5rem">
-        <a href="${pageContext.request.contextPath}/products" style="font-size:1.5rem;font-weight:700;color:var(--primary)">🛒 TechShop</a>
+        <a href="${pageContext.request.contextPath}/products" style="font-size:1.5rem;font-weight:700;color:var(--primary)">🛒 MiptShop</a>
         <h2 style="margin-top:.75rem">Создать аккаунт</h2>
     </div>
 

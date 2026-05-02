@@ -6,10 +6,10 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.shop</groupId>
-    <artifactId>techshop</artifactId>
+    <artifactId>miptshop</artifactId>
     <version>1.0</version>
     <packaging>war</packaging>
-    <name>TechShop</name>
+    <name>MiptShop</name>
 
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
@@ -48,7 +48,7 @@
     </dependencies>
 
     <build>
-        <finalName>techshop</finalName>
+        <finalName>miptshop</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

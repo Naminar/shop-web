@@ -1,8 +1,8 @@
--- TechShop Database Initialization Script
+-- MiptShop Database Initialization Script
 -- Run: mysql -u root -p < database/init.sql
 
-CREATE DATABASE IF NOT EXISTS techshop CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE techshop;
+CREATE DATABASE IF NOT EXISTS miptshop CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE miptshop;
 
 -- --------------------------------------------------------
 -- Table: users

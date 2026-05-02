@@ -1,4 +1,4 @@
-# TechShop
+# MiptShop
 
 ## How to run? 
 
@@ -70,13 +70,13 @@ private static final String PASSWORD = "1111";
 mysql -u root -p < database/init.sql
 
 mvn clean package
-cp target/techshop.war $CATALINA_HOME/webapps/
+cp target/miptshop.war $CATALINA_HOME/webapps/
 $CATALINA_HOME/bin/startup.sh
 ```
 
-page will be available on [http://localhost:8080/techshop/](http://localhost:8080/techshop/)
+page will be available on [http://localhost:8080/miptshop/](http://localhost:8080/miptshop/)
 
-shutdown
+**shutdown**
 ```
 $CATALINA_HOME/bin/shutdown.sh
 ```
@@ -84,7 +84,7 @@ $CATALINA_HOME/bin/shutdown.sh
 ```
 mysql -u root -p
 
-# DROP DATABASE techshop;
+# DROP DATABASE miptshop;
 # EXIT;
 
 # rerun again:
